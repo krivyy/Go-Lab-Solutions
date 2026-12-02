@@ -37,19 +37,32 @@ type semaphore struct {
 	theCounter chan struct{}
 }
 
+func (s *semaphore) init(max int) {
+	s.theCounter = make(chan struct{}, max)
+}
+
+func (s *semaphore) acquire() {
+	s.theCounter <- struct{}{}
+}
+
+func (s *semaphore) release() {
+	<-s.theCounter
+}
+
 // funcAcquite(sem *Semaphore) This isnt a valid function
 
 func main() {
 	maxGoroutines := 5
-	semaphore := make(chan struct{}, maxGoroutines)
+	var sem semaphore
+	sem.init(maxGoroutines)
 
 	var wg sync.WaitGroup
 	for i := 0; i < 20; i++ {
 		wg.Add(1)
 		go func(i int) {
 			defer wg.Done()
-			semaphore <- struct{}{}
-			defer func() { <-semaphore }()
+			sem.acquire()
+			defer sem.release()
 
 			// Simulate a task
 			fmt.Printf("Running task %d\n", i)
