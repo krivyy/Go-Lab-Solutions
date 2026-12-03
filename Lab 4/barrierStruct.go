@@ -18,6 +18,7 @@
 // Author: Terry Huynh (C00300806)
 // Created: 14/09/2026
 // Modified by: Terry
+// Description: the same reusable barrier wrapped in a struct with a wait() method so it is easy to reuse
 // Issues:
 // Helped by: C00259228, Shadrach (C00298390) and Isabel (C00303465)
 // Helped: Shadrach (C00298390) and Isabel (C00303465)

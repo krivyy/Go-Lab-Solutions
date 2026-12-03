@@ -18,6 +18,7 @@
 // Author: Terry Huynh (C00300806)
 // Created: 14/09/2026
 // Modified by: Terry
+// Description: simple barrier where the last goroutine to arrive releases everyone, so no one starts Part B early
 // Issues:
 // Helped by: C00259228, Shadrach (C00298390) and Isabel (C00303465)
 // Helped: Shadrach (C00298390) and Isabel (C00303465)

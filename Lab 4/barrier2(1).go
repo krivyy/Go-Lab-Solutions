@@ -18,6 +18,7 @@
 // Author: Terry Huynh (C00300806)
 // Created: 14/09/2026
 // Modified by: Terry
+// Description: reusable barrier for a loop, using two channels so no goroutine can get a round ahead
 // Issues:
 // Helped by: C00259228, Shadrach (C00298390) and Isabel (C00303465)
 // Helped: Shadrach (C00298390) and Isabel (C00303465)

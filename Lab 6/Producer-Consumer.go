@@ -18,6 +18,7 @@
 // Author: Terry Huynh (C00300806)
 // Created: 5/11/2026
 // Modified by: Terry
+// Description: producers and consumers share a buffered channel, waiting when it is full or empty
 // Issues:
 // Helped by: C00259228, Shadrach (C00298390) and Isabel (C00303465)
 // Helped: Shadrach (C00298390) and Isabel (C00303465)

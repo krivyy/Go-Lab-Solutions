@@ -18,6 +18,7 @@
 // Author: Terry Huynh (C00300806)
 // Created: 5/11/2026
 // Modified by: Terry
+// Description: dining philosophers, where forks are channels of size 1 and a footman of 4 stops deadlock
 // Issues:
 // Helped by: C00259228, Shadrach (C00298390) and Isabel (C00303465)
 // Helped: Shadrach (C00298390) and Isabel (C00303465)

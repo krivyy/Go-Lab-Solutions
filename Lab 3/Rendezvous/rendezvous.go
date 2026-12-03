@@ -18,6 +18,7 @@
 // Author: Terry Huynh (C00300806)
 // Created: 14/09/2026
 // Modified by: Terry
+// Description: barrier using a count, a mutex and a turnstile channel that the last goroutine to arrive opens
 // Issues:
 // Helped by: C00259228, Shadrach (C00298390) and Isabel (C00303465)
 // Helped: Shadrach (C00298390) and Isabel (C00303465)
